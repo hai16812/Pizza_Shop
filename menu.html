@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Items</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Link to font awesome to include icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style_pizza.css">
+    <link rel="stylesheet" href="style_menu.css">
+   </head>
+<body>
+    <header>
+        <div class="logo">PIZZA SHOP</div>
+        <!-- Hidden Checkbox -->
+        <input type="checkbox" id="menu-toggle">
+        <!-- Burger Icon -->
+        <label for="menu-toggle" class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+        </label>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="feature.html">Feature</a>
+            <a href="builder.html">Builder</a>
+            <a  href="contact_us.html">Contact Us</a>
+        </nav>
+        <button class="cta-btn">Order Now</button>
+    </header>
+    </section>
+     <!-- Menu Secction -->
+      <section class="menu" >
+          <h2>Menu</h2>
+          <div class="menu-filters">
+            <button class="filter-btn active" 
+            data-fiter="all">All</button>
+            <button class="filter-btn"
+            data-fiter="pizza">Pizza</button>
+            <button class="filter-btn"
+            data-fiter="pasta">Beverages</button>
+          </div>
+        </div>
+          <div class="menu-grid">
+            <div class="menu-card" data-categary="pizza">
+                <img src="./all_picture/pizza_menu4.jpg" height="200px">
+                <div class="menu-card-content">
+                    <h3>Cheese Pizza</h3>
+                    <p>Cheese pizza with cheese,and chili sauce.</p>
+                    <div class="price">$16.99</div>
+                </div>
+            </div>
+            <div class="menu-card" data-categary="pizza">
+                <img src="./all_picture/pizza_menu5.jpeg" height="200px">
+                <div class="menu-card-content">
+                    <h3>Vegetable Pizza</h3>
+                    <p>Vagetable pizza with tomato, garlic, tomato sauce and mushroom. </p>
+                    <div class="price">$10.99</div>
+                </div>
+            </div>
+            <div class="menu-card" data-categary="pasta">
+                <img src="./all_picture/pizza_menu6.jpg" height="200px">
+                <div class="menu-card-content">
+                    <h3>Meat Pizza</h3>
+                    <p>Meat pizza with meat(pork,beef,sausage and chicken) ,cheese and tomato sauce.</p>
+                    <div class="price">$19.99 </div>
+                </div>
+            </div>
+        </div>
+      </section>
+      <!-- menu 2 -->
+       <section >
+            <div class="menu-grid1">
+            <div class="menu-card1" data-categary="pizza">
+                <img src="./all_picture/pizzza_meatball.jpeg" height="200px">
+                <div class="menu-card-content1">
+                    <h3>Meatball Pizza</h3>
+                    <p>San Mariano tomatoes, fresh mozzarella, basil</p>
+                    <div class="price1">$12.99</div>
+                </div>
+            </div>
+            <div class="menu-card1" data-categary="pizza">
+                <img src="./all_picture/pizza_shrimp.jpg" height="200px">
+                <div class="menu-card-content1">
+                    <h3>Shrimp Pizza</h3>
+                    <p>Shrimp pizza with shrimp,cheese and tomato sauce.</p>
+                    <div class="price1">$17.99</div>
+                </div>
+            </div>
+            <div class="menu-card1" data-categary="pasta">
+                <img src="./all_picture/pizza_squid.jpg" height="200px">
+                <div class="menu-card-content1">
+                    <h3>Squid Pizza</h3>
+                    <p>Squid pizza with squid, cheese, tomato sauce, olive oil and bell pepper.</p>
+                    <div class="price1">$18.99 </div>
+                </div>
+            </div>
+      </section>
+      <!-- Menu 3 -->
+        <section >
+            <div class="menu-grid2">
+            <div class="menu-card2" data-categary="pizza">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYiMuCVCBHDDG5dmNEZ6Yk-5FIQPULxdZlFxbI6WUE6wNZDjy8hYHsdNpz&s=10" height="430px">
+                <div class="menu-card-content2">
+                    <h3>Ganzberg Beer</h3>
+                    
+                    <div class="price2">$2.00</div>
+                </div>
+            </div>
+            <div class="menu-card2" data-categary="pizza">
+                <img src="https://www.happybabiesmart.com/media/catalog/product/cache/5e1ce8f3403cd37e05c8dd47104720ac/2/7/277224909_4970017509758796_5730077178149914866_n.jpg" height="430px">
+                <div class="menu-card-content2">
+                    <h3>A bottle of water</h3>
+                    <div class="price2">$1.00</div>
+                </div>
+            </div>
+            <div class="menu-card2" data-categary="pasta">
+                <img src="/HTML_learn/All_Website/all_picture/soda_image.jfif" height="430px " >
+                <div class="menu-card-content2">
+                    <h3>Soda </h3>
+                    <div class="price2">$2.00 </div>
+                </div>
+            </div>
+      </section>
+      <!-- Menu 4 -->
+       <section >
+            <div class="menu-grid3">
+            <div class="menu-card3" data-categary="pizza">
+                <img src="./all_picture/fried_potato.jpg" height="200px">
+                <div class="menu-card-content3">
+                    <h3>Fried Potatoes </h3>
+                    
+                    <div class="price3">$3.00</div>
+                </div>
+            </div>
+            <div class="menu-card3" data-categary="pizza">
+                <img src="./all_picture/chicken_nuggets.webp" height="200px">
+                <div class="menu-card-content3">
+                    <h3>Chicken Nuggets</h3>
+                    <div class="price3">$4.00</div>
+                </div>
+            </div>
+            <div class="menu-card3" data-categary="pasta">
+                <img src="./all_picture/bbq_chicken.jpeg" height="200px">
+                <div class="menu-card-content3">
+                    <h3>BBQ Chicken Wings </h3>
+                    <div class="price3">$8.00 </div>
+                </div>
+            </div>
+      </section>
+      <!-- Footer -->
+        <section>
+         <footer>
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Pizza Shop</h3>
+                    <p>Bringing delicious flavors from Italy since 2020.</p>
+
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#feature">Feature</a></li>
+                        <li><a href="#Builder">Builder</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <p>271 Street, NY</p>
+                    <p>(855) 8757-8753</p>
+                    <p>info@pizzashop.com</p>
+                </div>
+            </div>
+            <div class="social-links">
+               <a href="#"><i class="fa-brands fa-instagram"></i></a> 
+               <a href="#"> <i class="fa-brands fa-square-facebook"></i></a> 
+               <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <div class="copyright">
+                0 2023 Pizza shop. All rights reserved.
+            </div>
+         </footer>
+       </section>
+    
+</body>
+</html>

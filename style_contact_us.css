@@ -1,0 +1,281 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    background: #111;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    margin-top: 60px;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 30px 8%;
+    background: #111;
+}
+
+.container .row{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.row section.col{
+    display: flex;
+    flex-direction: column;
+}
+
+.row section.left{
+    flex-basis: 35%;
+    min-width: 320px;
+    margin-right: 60px;
+}
+
+.row section.right{
+    flex-basis: 60%;
+}
+
+/* Left Section */
+section.left .contactTitle h2{
+    position: relative;
+    font-size: 28px;
+    color: #ddd;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+section.left .contactTitle h2::before{
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 1px;
+    background-color: #888;
+    top: 120%;
+    left: 0;
+}
+
+section.left .contactTitle h2::after{
+    content: '';
+    position: absolute;
+    width: 25%;
+    height: 3px;
+    background-color: dodgerblue;
+    top: calc(120% - 1px);
+    left: 0;
+}
+
+section.left .contactTitle p{
+    font-size: 17px;
+    color: #ccc;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    padding-bottom: 22px;
+}
+
+section.left .contactInfo{
+    margin-bottom: 16px;
+}
+
+.contactInfo .iconGroup{
+    display: flex;
+    align-items: center;
+    margin: 25px 0;
+}
+
+.iconGroup .icon{
+    width: 45px;
+    height: 45px;
+    border: 2px solid dodgerblue;
+    border-radius: 50%;
+    margin-right: 20px;
+    position: relative;
+}
+
+.iconGroup .icon i{
+    position: absolute;
+    font-size: 20px;
+    color: #ddd;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.iconGroup .details span{
+    display: block;
+    color: #888;
+    font-size: 18px;
+}
+
+.iconGroup .details span:first-child{
+    color: #ccc;
+    text-transform: uppercase;
+}
+
+/* Social Media */
+
+section.left .socialMedia{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 22px 0 20px;
+}
+
+.socialMedia a{
+    width: 35px;
+    height: 35px;
+    text-decoration: none;
+    text-align: center;
+    margin-right: 15px;
+    border-radius: 5px;
+    background-color: dodgerblue;
+    transition: 0.4s;
+}
+
+.socialMedia a i{
+    color: #fff;
+    line-height: 35px;
+    font-size: 18px;
+}
+
+.socialMedia a:hover{
+    transform: translateY(-5px);
+    background-color: #2e2e2e;
+    border: 1px solid dodgerblue;
+}
+
+.socialMedia a:hover i{
+    color: dodgerblue;
+}
+
+/* Right Section */
+
+.row section.right .messageForm{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 30px;
+}
+
+.row section.right .inputGroup{
+    position: relative;
+    margin: 18px 0;
+}
+
+.messageForm .halfWidth{
+    flex-basis: 48%;
+}
+
+.messageForm .fullWidth{
+    flex-basis: 100%;
+}
+
+.messageForm input,
+.messageForm textarea{
+    width: 100%;
+    font-size: 18px;
+    padding: 12px 0;
+    background-color: #2e2e2e;
+    color: #ddd;
+    border: none;
+    border-bottom: 2px solid #666;
+    outline: none;
+}
+
+.messageForm textarea{
+    resize: none;
+    height: 220px;
+    display: block;
+}
+
+textarea::-webkit-scrollbar{
+    width: 5px;
+}
+
+textarea::-webkit-scrollbar-track{
+    background-color: #1e1e1e;
+    border-radius: 15px;
+}
+
+textarea::-webkit-scrollbar-thumb{
+    background-color: dodgerblue;
+    border-radius: 15px;
+}
+
+/* Floating Labels */
+
+.inputGroup label{
+    position: absolute;
+    left: 0;
+    top: 12px;
+    color: #888;
+    font-size: 18px;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.inputGroup textarea ~ label{
+    top: 12px;
+}
+
+.inputGroup input:focus ~ label,
+.inputGroup textarea:focus ~ label,
+.inputGroup input:valid ~ label,
+.inputGroup textarea:valid ~ label{
+    transform: translateY(-30px);
+    font-size: 14px;
+    color: dodgerblue;
+}
+
+/* Button */
+
+.inputGroup button{
+    padding: 10px 25px;
+    font-size: 18px;
+    background-color: dodgerblue;
+    color: #fff;
+    border: 1px solid transparent;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.inputGroup button:hover{
+    background-color: #2e2e2e;
+    color: dodgerblue;
+    border-color: dodgerblue;
+}
+
+/* Responsive */
+
+@media(max-width:1100px){
+    .messageForm .halfWidth{
+        flex-basis: 100%;
+    }
+}
+
+@media(max-width:900px){
+
+    .container .row{
+        flex-wrap: wrap;
+    }
+
+    .row section.left,
+    .row section.right{
+        flex-basis: 100%;
+        margin: 0;
+    }
+
+    .row section.left{
+        margin-bottom: 50px;
+    }
+}
